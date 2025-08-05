@@ -1,0 +1,155 @@
+JasperGold Apps 2020.12 FCS 64 bits 2020.12.16 02:48:04 UTC
+
+Any disclosure about the Cadence Design Systems software or its use
+model to any third party violates the written Non-Disclosure Agreement
+between Cadence Design Systems, Inc. and the customer.
+
+THIS SOFTWARE CONTAINS CONFIDENTIAL INFORMATION AND TRADE SECRETS OF
+CADENCE DESIGN SYSTEMS, INC. USE, DISCLOSURE, OR REPRODUCTION IS
+PROHIBITED WITHOUT THE PRIOR EXPRESS WRITTEN PERMISSION OF CADENCE
+DESIGN SYSTEMS, INC.
+
+Copyright (C) 2000-2020 Cadence Design Systems, Inc. All Rights
+Reserved.  Unpublished -- rights reserved under the copyright laws of
+the United States.
+
+This product includes software developed by others and redistributed
+according to license agreement. See doc/third_party_readme.txt for
+further details.
+
+RESTRICTED RIGHTS LEGEND
+
+Use, duplication, or disclosure by the Government is subject to
+restrictions as set forth in subparagraph (c) (1) (ii) of the Rights in
+Technical Data and Computer Software clause at DFARS 252.227-7013 or
+subparagraphs (c) (1) and (2) of Commercial Computer Software -- Restricted
+Rights at 48 CFR 52.227-19, as applicable.
+
+
+                          Cadence Design Systems, Inc. 
+                          2655 Seely Avenue
+                          San Jose, CA 95134
+                          Phone: 408.943.1234
+
+For technical assistance visit http://support.cadence.com.
+
+JasperGold Apps Analysis Session - /nelms/UFAD/sudiptaparia/Downloads/lasso_mlcad/jgproject/sessionLogs/session_0
+
+INFO: successfully checked out licenses "jasper_interactive" and "jasper_pcov".
+INFO: reading configuration file "/home/UFAD/sudiptaparia/.config/jasper/jaspergold.conf".
+% check_cov -init -model all -type all
+true
+% analyze -sv run/aes_192/expand_key_type_A_192_w_assertions_hier_1.sv
+[-- (VERI-1482)] Analyzing Verilog file '/home/apps/cds/jasper/lib/verilog/packages/std/std.sv' into library 'std'
+[-- (VERI-1482)] Analyzing Verilog file 'run/aes_192/expand_key_type_A_192_w_assertions_hier_1.sv'
+% elaborate -top expand_key_type_A_192
+INFO (ISW003): Top module name is "expand_key_type_A_192".
+[INFO (HIER-8002)] run/aes_192/expand_key_type_A_192_w_assertions_hier_1.sv(129): Disabling old hierarchical reference handler
+[INFO (VERI-1018)] run/aes_192/expand_key_type_A_192_w_assertions_hier_1.sv(144): compiling module 'S'
+[INFO (VERI-1018)] run/aes_192/expand_key_type_A_192_w_assertions_hier_1.sv(130): compiling module 'S4'
+[INFO (VERI-1018)] run/aes_192/expand_key_type_A_192_w_assertions_hier_1.sv(1): compiling module 'expand_key_type_A_192'
+INFO (INL003): Clearing all state information (assumes, stopats, and so forth).
+INFO (ICOV005): Invoking auto-setup: Creating a coverage model with the following parameters:
+    model = Branch Functional Expression Toggle Statement
+    include_x_cover_items = False
+    include_empty_branch_cover_items = False
+    exclude_cover_expression_calculation = False
+    enable_proof_core = True
+    skip_ternary_branches = False
+    type = all
+    regexp = False
+    toggle_mutation_type = StopAt
+
+INFO (ICOV008): Adding all assertions to the coverage database.
+INFO (ICOV009): Finished auto-setup.
+expand_key_type_A_192
+[<embedded>] % clock clk
+[<embedded>] % reset rst
+INFO (IPM031): Clearing proof results of all properties.
+INFO (IRS006): Current reset condition is "rst".
+[<embedded>] % get_design_info
+Statistics [for instance "expand_key_type_A_192"]
+---------------------------
+# Flops:         11 (2840) (349 property flop bits)
+# Latches:       0 (0)
+# Gates:         6529 (20236)
+# Nets:          6589
+# Ports:         6
+# RTL Lines:     411
+# RTL Instances: 6
+# Embedded Assumptions: 0
+# Embedded Assertions:  13
+# Embedded Covers:      12
+2840
+[<embedded>] % check_cov -measure
+INFO (IRS029): Starting reset analysis: phase 1 of 4.
+INFO (IRS030): Running reset analysis: phase 2 of 4.
+INFO (IRS031): Running reset analysis: phase 3 of 4.
+INFO (IRS020): Starting the reset analysis simulation with a limit of 100 iterations (phase 4 of 4).
+INFO (IRS024): Reset iterations 0 to 4 analyzed.
+INFO (IRS018): Reset analysis simulation executed for 3 iterations. Assigned values for 416 of 416 design flops, 0 of 0 design latches, 2443 of 2443 internal elements.
+INFO (IRS039): Reset analysis complete.
+INFO (ICOV029): Measuring {stimuli , proof , bound} coverage for task {<embedded>}.
+INFO (ICOV033): Starting {proof} measurement for task {<embedded>}.
+INFO (ICOV033): Starting {stimuli} measurement for task {<embedded>}.
+INFO (IPF137): Word-level reduction is not enabled for Proof Core.
+AMcustom1: Custom engine code is hT3NE7hP/2Fz2XrVSbG0RDiSlOmcEY54dTxWvdDsI3//MxFcPzdQEJVlimlZshtLUKCpt0qXHu9EQAivsvCTP5Pi2s9EBccXnc85FrzRRX45WcXC5XpA9kyHdIYmOxUqsRrN5ntdfkwHRnO7f82Dn4pCsne09HV19Yd/o8VzV0c8nka+2MMhbNDEdLGC4SmTi8oNy00Nn40QJnMevDlPY3jIAQA
+Ncustom2: Custom engine code is hT3OXrhPByJp3TrFSTLhUmMH4KVtJgmTCnNDF46yMXOKY48m4LS5nE7yBzFjA7kDuwO/GhGUpEPiky3p3wmPn3dJZHxFMsafSoObRzSC+tn7sEY0WbTdZ/FV4hL3MYH/b1CIUvXSWR4wqEoVLsmMOD4xIPT4lI1LO6ZCO7PnnWQuLwetnvKlrXx6wCW/A+x+enqslg1YPobi4wEF/EvbzOvcTYdJvl2s4H2yZg2b2ofAVN5WvhWk1HoBAA
+Ncustom3: Custom engine code is hT3NR7hPByFp3TrFSTLhUmMH4KWtJglTyV/c51BHEeZWamnJv767nE6PCak26bd3gf3XGN3rIRheufhDieCJQVISo+gNYUKhiUedBKGtsP/a18svAnlMJZudHxDFwK5ufsyoxsIyiAeSY2oi3tEuoDHr5gw42DFKAG3PqO3CEsl8Azzdt3pl5nGA1Ifv2H02eYsFzWb/nfp8PMb3F0krE/EgBcm8TD9Div8BAA
+Tricustom4: Custom engine code is hT3Nu7hP3fiYQADBZnYcglNHp9bfd7EOeniIqP/ji8sGLQu8yhsFO+wxJ+O+R0bU8g/IewXFomyos+viQnWc2xYNYmMqpo3i40O7DaZR7qfp4YqNx26KRvQ/qx0BAA
+INFO (ICOV034): Finished {proof} measurement for task {<embedded>}.
+INFO (ICOV034): Finished {stimuli} measurement for task {<embedded>}.
+INFO (ICOV033): Starting {deadcode} measurement for task {<embedded>}.
+INFO (ICOV028): Loading coverage metrics from prove/hunt results.
+INFO (ICOV033): Starting {coi} measurement for task {<embedded>}.
+INFO (ICOV034): Finished {coi} measurement for task {<embedded>}.
+INFO (ICOV034): Finished {deadcode} measurement for task {<embedded>}.
+INFO (ICOV033): Starting {deadcode} measurement for task {<embedded>}.
+INFO (ICOV028): Loading coverage metrics from prove/hunt results.
+INFO (ICOV033): Starting {coi} measurement for task {<embedded>}.
+INFO (ICOV034): Finished {coi} measurement for task {<embedded>}.
+INFO (ICOV034): Finished {deadcode} measurement for task {<embedded>}.
+INFO (ICOV030): Completed measure for task {<embedded>}.
+INFO (ICOV033): Starting {coi} measurement for task {<embedded>}.
+INFO (ICOV034): Finished {coi} measurement for task {<embedded>}.
+[<embedded>] % check_cov -report
+|+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
+| COVERAGE SUMMARY                                                                                                                                                                            |
+|+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
+| Total Tasks: 1( <embedded> )                                                                                                                                                                |
+| Models: All model                                                                                                                                                                           |
+| Total Cover Items: 3491                                                                                                                                                                     |
+|+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
+| Instance Name                                              | Formal                                   | Stimuli                                  | Checker                                  |
+|                                                            | Coverage                                 | Coverage                                 | Coverage                                 |
+|+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
+|expand_key_type_A_192                                       |97.42% (3401/3491)                        |99.31% (3467/3491)                        |97.59% (3395/3479)                        |
+||--S4_0                                                     |99.41% (2189/2202)                        |99.41% (2189/2202)                        |99.41% (2189/2202)                        |
+|||--S_0                                                     |99.44% (531/534)                          |99.44% (531/534)                          |99.44% (531/534)                          |
+|||--S_1                                                     |99.44% (531/534)                          |99.44% (531/534)                          |99.44% (531/534)                          |
+|||--S_2                                                     |99.44% (531/534)                          |99.44% (531/534)                          |99.44% (531/534)                          |
+|||--S_3                                                     |99.44% (531/534)                          |99.44% (531/534)                          |99.44% (531/534)                          |
+|+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
+|+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
+| ASSERT SUMMARY                                                                                                                                                                              |
+|+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
+| Total Tasks: 1( <embedded> )                                                                                                                                                                |
+| Total Assertions: 13                                                                                                                                                                        |
+|+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
+| Assert                                                     | Bounded      | Assert           | In COI           | Covered CIs      | Covered CIs      | Undetermined     | Undetermined CIs |
+| Name                                                       | Coverage(%)  | Bound            |                  | Beyond Bound     | Max Bound        | CIs              | Max Bound        |
+|+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
+|+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
+|Total number of Undetermined Assertions: 0                                                                                                                                                   |
+|Total number of Proven Assertions: 7                                                                                                                                                         |
+|Total number of CEX Assertions: 6                                                                                                                                                            |
+|Total number of Unprocessed Assertions: 0                                                                                                                                                    |
+|+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
+[<embedded>] % exit
+[<embedded>] % INFO (IPL005): Received request to exit from the console.
+INFO (IPL014): Waiting for the Tcl-thread to exit.
+INFO: Waiting for proof threads to stop...
+INFO: Proof threads stopped.
+INFO (IPL018): The peak resident set memory use for this session was 0.482 GB.
+INFO (IPL015): The Tcl-thread exited with status 0.
+INFO (IPL016): Exiting the analysis session with status 0.

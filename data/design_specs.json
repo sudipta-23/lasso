@@ -1,0 +1,58 @@
+{
+  "soc_name": "MIT-CEP",
+  "type": "Open-source",
+  "usage": "Academic",
+  "bus": "AXI4",
+  "master_ip_count": 1,
+  "slave_ip_count": 11,
+  "ips": [
+    {
+      "ip_name": "AES_192",
+      "base_address": "0x93000000",
+      "type": "crypto",
+      "privilege_level": "privileged",
+      "description": "AES-192 encryption engine with pipelined key expansion and round transformations.",
+      "inputs": ["clk", "rst", "start", "state", "key"],
+      "outputs": ["out", "out_valid"],
+      "submodules": [
+        {
+          "name": "KeyExpansion",
+          "description": "Handles AES-192 key expansion across multiple rounds.",
+          "instantiated_modules": [
+            "expand_key_type_D_192",
+            "expand_key_type_B_192",
+            "expand_key_type_A_192",
+            "expand_key_type_C_192"
+          ],
+          "access_control": {
+            "allowed_domains": ["secure"],
+            "allowed_privilege_levels": ["privileged"]
+          }
+        },
+        {
+          "name": "OneRound",
+          "description": "Sequential AES rounds (11 in total) processing the state using round keys.",
+          "instantiated_modules": [
+            "one_round"
+          ],
+          "access_control": {
+            "allowed_domains": ["secure"],
+            "allowed_privilege_levels": ["privileged"]
+          }
+        },
+        {
+          "name": "FinalRound",
+          "description": "Final AES round without MixColumns transformation.",
+          "instantiated_modules": [
+            "final_round"
+          ],
+          "access_control": {
+            "allowed_domains": ["secure"],
+            "allowed_privilege_levels": ["privileged"]
+          }
+        }
+      ]
+    }
+  ]
+}
+
