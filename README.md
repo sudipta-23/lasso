@@ -6,6 +6,7 @@ This repository contains the artifacts accompanying our paper titled **LASSO: LL
 **LASSO** provides a novel automated framework for efficiently generating non-vacious security properties and SystemVerilog Assertions (SVAs) for comprehensive SoC verification. 
 
 ## Directory Structure
+```
 .
  |--build (excluded due to GitHub limitations)
  |--code
@@ -29,7 +30,7 @@ This repository contains the artifacts accompanying our paper titled **LASSO: LL
         |--expand_key_type_A_192_w_assertions_hier_<x>.sv -- input module with generated assertions appended including all related submodules
  |--run.sh  -- example script to run the tool
  |--requirements.txt  -- packages required to be installed
-
+```
 
 ## Requirements
 1. OpenAI API Key (requires premium subscription, pay-as-you-go model i.e. charged based on the number of tokens usage)
