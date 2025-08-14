@@ -38,7 +38,8 @@ This repository contains the artifacts accompanying our paper titled **LASSO: LL
 3. Python >= 3.8.3 or above
 4. Packages required:
 
-    - standard modules that are usually included with standard Python distributions:  
+    - standard modules that are usually included with standard Python distributions:
+      ```
       argparse -- for command-line argument parsing
       os -- for interacting with the operating system
       re -- for regular expressions
@@ -46,7 +47,7 @@ This repository contains the artifacts accompanying our paper titled **LASSO: LL
       sys -- for accessing system-specific parameters
       shutil -- for file operations (e.g., copy, move)
       collections.defaultdict -- for dictionary-like containers
-
+      ```
     - external packages are specified in requirements.txt and can be installed using the following command:
 
     ```console
@@ -61,6 +62,7 @@ usage: main.py [-h] --d DIR --e EXEDIR --t TOP --c CONFIG [--s SPECS]
 User Provided Arguments
 
 required arguments:
+```
   -h, --help            show this help message and exit
   --d DIR, --dir DIR    File directory
   --e EXEDIR, --exedir EXEDIR
@@ -68,13 +70,17 @@ required arguments:
   --t TOP, --top TOP    Top-level module name
   --c CONFIG, --config CONFIG
                         Config JSON file path
+```
+
 optional arguments:
+```
   --s SPECS, --specs SPECS
                         JSON file provided by user
   --th THRESHOLD, --threshold THRESHOLD
                         Setting the Threshold value
   --rag                 RAG to be used or not
   --doc DOC             Doc file required for RAG
+```
 
 ## Example
 
